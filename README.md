@@ -16,6 +16,7 @@ Software engineer working on partner integrations and AI-driven automation.
 | --- | --- | --- |
 | [EKS](https://github.com/kayron-labs/eks-showcase) | School management SaaS for Turkish K-12 schools — mobile app, web panel, admin console | React Native, Expo, React, Go, PostgreSQL |
 | [Kayron Automation](https://github.com/kayron-labs/kayron-automation-showcase) | Plain-language automation platform: Claude Code designs, validates and deploys n8n workflows | n8n, Node.js, Claude Code |
+| [Rack](https://github.com/kayron-labs/rack-showcase) | Mobile app for personal trainers and their clients — sessions, packages, payments, progress | React Native, Expo, TypeScript, Supabase |
 | [finadvisor](https://github.com/alperkirkus/finadvisor) | Financial statement analysis from SEC EDGAR filings, with a point-in-time backtest | Python |
 | [fintech-backend](https://github.com/alperkirkus/fintech-backend) | Fintech-style backend with replicas and a full observability stack | Go, PostgreSQL, Redis, Prometheus, Grafana, Jaeger |
 
