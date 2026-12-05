@@ -5,8 +5,8 @@ Software engineer working on partner integrations and AI-driven automation.
 - At **Insider One** I build product customizations and integrations for partners — Go web
   services, REST APIs and webhooks on the backend, vanilla JavaScript on the frontend — and I'm
   part of the team automating this work with Claude.
-- I co-founded **[Kayron Labs](https://github.com/kayron-labs)**, a two-person studio where we
-  build products with an AI-native workflow.
+- With a friend, I build side projects under **[Kayron Labs](https://github.com/kayron-labs)**,
+  using an AI-native workflow.
 - Before that I co-founded **Minipoi**, an e-commerce company for preschool education sets,
   where I built the website and the React Native mobile app.
 
